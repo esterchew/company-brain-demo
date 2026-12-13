@@ -12,6 +12,8 @@ Any AI tool (Claude, Copilot, Grok, Cursor...) that opens this folder should rea
   - `wiki/projects/` — one page per project or deal
   - `wiki/accounts/` — one page per prospect company we have not sold to yet
   - `wiki/topics/` — concepts, processes, comparisons, market overview, priority list, saved answers
+- `zapdos/` — a separate BD brain for Zapdos Labs with its own raw/, wiki/ and pipeline. Follow `zapdos/CLAUDE.md` as well as this file when working there.
+- `agents/` — written roles (lead-finder, meeting-prep, call-notes, pipeline-keeper). When asked to act as an agent, read its file first.
 - `templates/` — the required structure for each page type. Always copy the matching template when creating a new page.
 - `index.md` — table of contents: every wiki page with a one-line summary.
 - `log.md` — running record of every change you make.

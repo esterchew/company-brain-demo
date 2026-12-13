@@ -6,6 +6,7 @@ Built on Andrej Karpathy's [LLM Wiki pattern](https://gist.github.com/karpathy/4
 **The scenario:** we're a small (fictional) startup selling an AI demand-forecasting tool to warehouses.
 - **Part 1** shows how the brain keeps an existing client's information up to date as emails and meetings come in.
 - **Part 2** shows how the same brain supports business development: researching real companies from public sources and deciding who to approach next.
+- **Part 3** applies it to a real company: a BD brain for **[Zapdos Labs](zapdos/README.md)**, with prospects, a pipeline and a meeting brief, plus **[agents](agents/README.md)** that run on top of the brain.
 
 > **What's real and what isn't:** our startup, Brightleaf Logistics, Daniel Tan and Priya Nair are fictional.
 > The five prospect companies in Part 2 are **real**, researched from **public sources only**, with a link to every source.
@@ -52,6 +53,19 @@ The second source **changes facts from the first**. The AI updated every affecte
 Every account page separates **facts** (each with a source) from **"Our read:"** inferences, so a reader can check what is known versus what is judgment.
 
 **Short version of the ranking:** SingPost first (a public cost-to-serve target and a new single hub where forecasting errors are expensive), Ninja Van second (clearest pain, but budget risk), YCH as a channel partner rather than a buyer, and CWT and SATS last because both are building AI in-house.
+
+## Part 3: A BD brain for Zapdos Labs (real companies, public sources)
+
+A practice run of a business development intern's first week at Zapdos Labs, which runs AI video agents on a site's existing cameras. **[Start here](zapdos/README.md).**
+
+- **[Why now](zapdos/wiki/topics/why-now.md):** large Singapore construction sites must already have cameras, contractors are adopting AI video, and safety pressure rose in 2026.
+- **[Priority list](zapdos/wiki/topics/priority-list.md):** Chip Eng Seng, Seatrium, metalworking SMEs, Woh Hup, Zheng Keng.
+- **[Pipeline](zapdos/pipeline.md):** every prospect with a next step, an owner and a date.
+- **[Meeting brief](zapdos/wiki/meeting-prep/chip-eng-seng-brief.md):** one page for a first call with the top prospect.
+
+## Agents on top of the brain
+
+**[agents/](agents/README.md)** holds written roles any AI tool can take on: a **lead-finder**, **meeting-prep**, **call-notes** and **pipeline-keeper** agent. They read from the brain and write back to it. They draft; a person decides and sends.
 
 ## Try it yourself
 

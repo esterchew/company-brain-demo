@@ -19,6 +19,16 @@ Table of contents for the wiki. The AI keeps this up to date.
 ## Projects
 - [[brightleaf-ai-forecasting-pilot]] — 3-month pilot, go-live 1 Feb 2027, revised plan due 15 Dec 2026
 
+## Zapdos BD brain (separate folder: zapdos/)
+- [[why-now]] — cameras mandatory on large sites, AI video already accepted, rising safety pressure
+- [[zapdos-offer]] / [[competitors]] — what Zapdos sells (public info) and who it competes with
+- Accounts: [[chip-eng-seng]] (#1) · [[seatrium]] (#2) · [[metalworking-smes]] (#3, segment) · [[woh-hup]] (#4) · [[zheng-keng]] (#5, proof point)
+- [[chip-eng-seng-brief]] — meeting prep for the top prospect
+- `zapdos/pipeline.md` — who owes the next move, by when
+
+## Agents (agents/)
+- lead-finder · meeting-prep · call-notes · pipeline-keeper
+
 ## Topics
 - [[market-overview]] — Singapore logistics and AI: automation push, volatile volumes, who builds in-house
 - [[priority-list]] — ranking of the 5 prospects with scoring and a draft first outreach to SingPost
