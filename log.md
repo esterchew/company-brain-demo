@@ -6,3 +6,6 @@ One line per change, newest at the bottom. Format:
 2026-12-11 | setup | Company brain created from starter kit | —
 2026-12-12 | ingest | Created brightleaf-logistics, daniel-tan, priya-nair, brightleaf-ai-forecasting-pilot | raw/2026-12-01_email_brightleaf-kickoff.md
 2026-12-12 | ingest | Updated all four pages: scope to two sites, go-live to 1 Feb 2027, plan due 15 Dec, Priya's update preference, open budget question | raw/2026-12-08_meeting_brightleaf-followup.md
+2026-12-13 | setup | Added wiki/accounts/, account template and rules for public web sources in CLAUDE.md | —
+2026-12-13 | ingest | Created account pages: singpost, ninja-van, ych-group, cwt, sats | 14 company source notes in raw/ dated 2026-12-13
+2026-12-13 | ingest | Created market-overview and priority-list | all 16 source notes dated 2026-12-13 (incl. 2 market sources)

@@ -10,7 +10,8 @@ Any AI tool (Claude, Copilot, Grok, Cursor...) that opens this folder should rea
   - `wiki/clients/` — one page per client company
   - `wiki/people/` — one page per person (clients' contacts and our own staff)
   - `wiki/projects/` — one page per project or deal
-  - `wiki/topics/` — concepts, processes, comparisons, saved answers
+  - `wiki/accounts/` — one page per prospect company we have not sold to yet
+  - `wiki/topics/` — concepts, processes, comparisons, market overview, priority list, saved answers
 - `templates/` — the required structure for each page type. Always copy the matching template when creating a new page.
 - `index.md` — table of contents: every wiki page with a one-line summary.
 - `log.md` — running record of every change you make.
@@ -32,6 +33,15 @@ For each new file in `raw/` that is not yet listed in `log.md`:
 6. Add links between related pages (client ↔ people ↔ projects).
 7. Update `index.md` and add one line per file to `log.md`.
 8. Finish by telling the user which pages you created and updated.
+
+## Rules for public web sources (prospect research)
+
+- Save each web source in `raw/` as a short note **in your own words** with the link and publish date. Never paste the article itself.
+- Name these files `YYYY-MM-DD_source_company-topic.md`, using the date the source was collected.
+- On account pages, keep **facts** (with a source) separate from **inferences**. Every inference starts with "Our read:".
+- Record people by role only (e.g. "head of operations"), not by name or personal details.
+- When a prospect becomes a client, move its page from `wiki/accounts/` to `wiki/clients/` and note the date in `log.md`.
+- After ingesting prospect sources, update `wiki/topics/market-overview.md` and re-check `wiki/topics/priority-list.md`. Flag any change in ranking to the user. Do not re-rank silently.
 
 ## Operation 2: QUERY (when asked a question)
 
