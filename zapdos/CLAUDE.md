@@ -19,3 +19,5 @@ Extra rules for this folder:
 - Record people by role only until a meeting is booked; then the meeting-prep brief may name the attendee.
 - After any ingest or call note, update `pipeline.md`: no row without a next step, an owner and a date.
 - Product claims must come from `wiki/topics/zapdos-offer.md`. Don't invent features, prices or customers.
+- When Ester makes a call (keeps, drops or re-ranks something, corrects a fact, changes tone), label it **"My call:"** on the page and add an entry to `my-decisions.md`. Never write "My call:" for your own suggestions; those stay "Our read:".
+- When you get something wrong and Ester catches it, add it under "What broke" in `my-decisions.md`.

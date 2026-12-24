@@ -19,4 +19,6 @@ Also: [What Zapdos sells](wiki/topics/zapdos-offer.md) · [Competitors](wiki/top
 I built this with Claude: it searched public sources, saved each one as a short note, and drafted the account pages and a first ranking for me to review.
 The [agents](../agents/) folder writes those same steps down as reusable roles (**lead-finder**, **meeting-prep**, **call-notes**, **pipeline-keeper**) so any AI tool can repeat them on new prospects. Agents draft and a person decides and sends, so nothing goes out automatically.
 
+My own calls, checks and corrections are in **[my decisions log](my-decisions.md)**.
+
 **What's real and what's a draft:** every fact links to a public source. Lines starting "Our read:" are judgment, not fact. The ranking is a first pass. The pipeline and meeting brief are **illustrative**: no one has been contacted.

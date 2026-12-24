@@ -11,6 +11,9 @@ Built on Andrej Karpathy's [LLM Wiki pattern](https://gist.github.com/karpathy/4
 > **What's real and what isn't:** our startup, Brightleaf Logistics, Daniel Tan and Priya Nair are fictional.
 > The five prospect companies in Part 2 are **real**, researched from **public sources only**, with a link to every source.
 
+## How this was made
+Built with Claude (Anthropic). Claude did the web research, saved the sources and drafted the pages and repo commits. My own decisions, checks and corrections are recorded in **[my decisions log](zapdos/my-decisions.md)**.
+
 ## How it works
 
 ```
