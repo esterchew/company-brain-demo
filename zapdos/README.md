@@ -8,6 +8,7 @@ Everything comes from **public sources**. It is not Zapdos data, and the ranking
 2. **[Priority list](wiki/topics/priority-list.md):** five prospects ranked, and why.
 3. **[Pipeline](pipeline.md):** who owes the next move, by when.
 4. **[Meeting prep: Chip Eng Seng](wiki/meeting-prep/chip-eng-seng-brief.md):** a one-page brief for the CEO's first call.
+5. **[CCTV installer channel](wiki/topics/installer-channel.md):** selling through the companies that already install the cameras, with a shortlist and a draft pitch.
 
 ## Accounts
 [Chip Eng Seng](wiki/accounts/chip-eng-seng.md) · [Seatrium](wiki/accounts/seatrium.md) · [Metalworking SMEs (segment)](wiki/accounts/metalworking-smes.md) · [Woh Hup](wiki/accounts/woh-hup.md) · [Zheng Keng](wiki/accounts/zheng-keng.md)

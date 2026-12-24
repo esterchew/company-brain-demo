@@ -24,6 +24,7 @@ Table of contents for the wiki. The AI keeps this up to date.
 - [[zapdos-offer]] / [[competitors]] — what Zapdos sells (public info) and who it competes with
 - Accounts: [[chip-eng-seng]] (#1) · [[seatrium]] (#2) · [[metalworking-smes]] (#3, segment) · [[woh-hup]] (#4) · [[zheng-keng]] (#5, proof point)
 - [[chip-eng-seng-brief]] — meeting prep for the top prospect
+- [[installer-channel]] — selling through CCTV installers: grant hook, shortlist, draft pitch
 - `zapdos/pipeline.md` — who owes the next move, by when
 
 ## Agents (agents/)

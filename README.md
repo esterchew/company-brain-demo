@@ -62,6 +62,7 @@ A practice run of a business development intern's first week at Zapdos Labs, whi
 - **[Priority list](zapdos/wiki/topics/priority-list.md):** Chip Eng Seng, Seatrium, metalworking SMEs, Woh Hup, Zheng Keng.
 - **[Pipeline](zapdos/pipeline.md):** every prospect with a next step, an owner and a date.
 - **[Meeting brief](zapdos/wiki/meeting-prep/chip-eng-seng-brief.md):** one page for a first call with the top prospect.
+- **[Installer channel](zapdos/wiki/topics/installer-channel.md):** selling through the CCTV installers already on every large site.
 
 ## Agents on top of the brain
 

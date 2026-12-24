@@ -17,3 +17,6 @@
 3. **Metalworking SMEs third:** Zapdos's core market with clear MOM pressure and grants, but needs a named list and a channel (associations, events).
 4. **Woh Hup fourth:** same pitch as #1, so run it second and improve on what we learn.
 5. **Zheng Keng last as a target:** already uses video AI, but it is the best public proof that this works in Singapore.
+
+## Channel alongside direct sales
+Besides selling to these companies directly, CCTV installers could bring Zapdos into many sites at once. See [[installer-channel]]. Our read: run both: one direct pilot (#1) to get a Singapore case study, and 2–3 installer conversations to test the channel.

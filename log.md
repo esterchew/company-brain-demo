@@ -11,3 +11,4 @@ One line per change, newest at the bottom. Format:
 2026-12-13 | ingest | Created market-overview and priority-list | all 16 source notes dated 2026-12-13 (incl. 2 market sources)
 2026-12-13 | setup | Added zapdos/ BD brain (own CLAUDE.md, raw/, wiki/, pipeline) and agents/ instruction files | —
 2026-12-13 | ingest | Created zapdos accounts: chip-eng-seng, seatrium, metalworking-smes, woh-hup, zheng-keng; topics: zapdos-offer, why-now, competitors, priority-list; pipeline; meeting brief for chip-eng-seng | 14 source notes in zapdos/raw/ dated 2026-12-13
+2026-12-25 | ingest | Created zapdos installer-channel page; added installer rows to pipeline and channel note to priority list | 4 source notes in zapdos/raw/ dated 2026-12-25
