@@ -1,6 +1,7 @@
 # Pipeline: who owes the next move, by when
 
 **Last updated:** 2026-12-13
+**Illustrative:** shows how the pipeline would be run. No company on it has been contacted.
 Stages: Research → Contacted → Meeting → Pilot proposed → Pilot live → Won / Lost
 
 | Account | Stage | Next step | Owner | Due |
